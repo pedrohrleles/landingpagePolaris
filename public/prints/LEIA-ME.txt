@@ -1,0 +1,17 @@
+Coloque aqui os prints com os nomes img1.png ... img12.png (ou .jpg / .webp).
+A página troca o espaço reservado pela imagem automaticamente.
+
+img1  Tela inicial (dashboard)
+img2  Ponto: espelho ou banco de horas
+img3  Recrutamento: funil de uma vaga
+img4  Férias
+img5  Cadastro do colaborador (vertical)
+img6  Assinatura de documentos (vertical)
+img7  Treinamentos
+img8  Relatórios / People Analytics
+img9  Admissão digital (vertical)
+img10 App: bater ponto (print do celular)
+img11 App: início (print do celular)
+img12 App: documentos (print do celular)
+
+Tamanhos sugeridos: telas do computador 1600x1000; verticais 1200x1500; celular 1170x2532.
